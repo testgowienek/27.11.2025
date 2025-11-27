@@ -1,0 +1,88 @@
+table, th, td {
+    border: 1px dotted lightblue;
+    border-collapse: collapse;
+
+}
+
+body{
+    font-family: Ti
+}
+
+h3 {
+    font-family: Arial, sans-serif;
+    font-size: 2em;
+    color: #615d56;
+}
+
+p{
+    font-family: "Science Gothic", Courier, monospace;
+    font-size: 15.em;
+    color:blue
+}
+
+
+.noto-sans-osage-regular {
+  font-family: "Noto Sans Osage", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* 
+span{
+    color: red;
+}
+
+#wazny{
+    color: red;
+}
+
+#accpet{
+    color: green;
+} */
+
+#xx-small{
+    font-size: xx-small;
+    font-style: italic;
+    
+}
+
+#x-small{
+    font-size: x-small;
+    font-style: oblique;
+    
+    
+}
+
+#small{
+    font-size: small
+    
+    
+}
+
+#medium{
+    font-size: medium;
+    font-style: italic;
+    
+    
+}
+
+#large{
+    font-size: large;
+    font-style: oblique;
+    
+    
+}
+#x-large{
+    font-size: x-large
+    
+    
+}
+
+#xx-large{
+    font-size: xx-large
+    
+    
+}
+
+#styl_czcionki, #kapitalki{
+    font-variant: small-caps
+}
